@@ -1,136 +1,199 @@
 # arXiv AI & Computer Science Research Radar
-**Generated:** 2026-12-09 19:29:38 UTC
+**Generated:** 2026-12-10 02:04:44 UTC
 **Target Categories:** cs.AI, cs.LG, cs.CL, cs.CV, cs.RO, cs.MA, cs.NE, stat.ML, cs.SE, cs.CR, cs.DC, cs.IR
 **High-Yield Papers Analyzed:** 10
 
 ---
 
-### [Governed Memory: A Production Architecture for Multi-Agent Workflows](http://arxiv.org/abs/2603.17787v1)
-**arXiv ID:** `2603.17787v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2603.17787v1) | **Published:** 2026-03-18
-**Authors:** Hamed Taheri
+### [Agent Capability as a Resource: Feasibility-Oriented Neural Auction for Capability-aware Task Allocation in the Internet of Agents](http://arxiv.org/abs/2612.14229v1)
+**arXiv ID:** `2612.14229v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.14229v1) | **Published:** 2026-12-09
+**Authors:** Yongju Tong, Jiawen Kang, Ying-Jun Angela Zhang, Jianhang Tang, Xiaohuan Li et al.
 
 #### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** Enterprise AI deploys dozens of autonomous agent nodes across workflows, each acting on the same entities with no shared memory and no common governance. We identify five structural challenges arising from this memory governance gap: memory silos across agent workflows; governance fragmentation acro...
-2. **Key Technical Contributions:** From Abstract: ss teams and tools; unstructured memories unusable by downstream systems; redundant context delivery in autonomous multi-step executions; and silent quality degradation without feedback loops. We present Governed Memory, a shared memory and governance layer addressing this gap through four mechanism
-3. **Methodology & Architecture:** Categories: cs.AI, cs.CL, cs.MA. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-03-18. Detailed empirical evaluation provided in full manuscript.
+1. **Core Problem & Thesis:** The Internet of Agents (IoA) enables heterogeneous autonomous agents to collaborate and execute distributed tasks through wired/wireless connectivity. Unlike conventional resource orchestration, task execution in IoA depends on both wireless communication and computing resources and agent-specific p...
+2. **Key Technical Contributions:** From Abstract: erception, reasoning, and execution capabilities. Therefore, we propose a new resource-capability-aware task allocation framework for heterogeneous IoA networks. We jointly characterize the physical resources and capabilities of agents through resource-capability profiles and model task requirements
+3. **Methodology & Architecture:** Categories: cs.NI, cs.LG. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** CONCLUSION
+In this paper, we proposed a resource-capability-aware task
+allocation framework for heterogeneous IoA, jointly charac-
+terizing communication, computation, and memory resources
+together with perception, reasoning, and execution capabili-
+ties. We developed a feasibility-oriented neural unit-demand
+auction that incorporates auction platform-verified resource-
+capability feasibility into randomized allocation and payment
+learning. To improve regret estimation during training, we
+further designed a hybrid multi-start best-misreport search
+combining diverse initialization, gradient-based refinement,
+and derivative-free exploration. Experiments on a common
+realistic test set showed that the proposed method substan-
+tially reduced emp
 5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
 
 ---
 
-### [Mesh Memory Protocol: Semantic Infrastructure for Multi-Agent LLM Systems](http://arxiv.org/abs/2604.19540v1)
-**arXiv ID:** `2604.19540v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2604.19540v1) | **Published:** 2026-04-21
-**Authors:** Hongwei Xu
+### [Data-Efficient Attribute Classification for Wildlife Re-Identification with Vision Foundation Models](http://arxiv.org/abs/2612.14262v1)
+**arXiv ID:** `2612.14262v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.14262v1) | **Published:** 2026-12-09
+**Authors:** Ankit Kumar Upadhyay, Fedor Zolotarev, Ekaterina Nepovinnykh, David Kimiti, Martha Fischer et al.
 
 #### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** Teams of LLM agents increasingly collaborate on tasks spanning days or weeks: multi-day data-generation sprints where generator, reviewer, and auditor agents coordinate in real time on overlapping batches; specialists carrying findings forward across session restarts; product decisions compounding o...
-2. **Key Technical Contributions:** From Abstract: ver many review rounds. This requires agents to share, evaluate, and combine each other's cognitive state in real time across sessions. We call this cross-session agent-to-agent cognitive collaboration, distinct from parallel agent execution. To enable it, three problems must be solved together. (P1
-3. **Methodology & Architecture:** Categories: cs.MA, cs.AI. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-04-21. Detailed empirical evaluation provided in full manuscript.
+1. **Core Problem & Thesis:** Photographic re-identification (re-ID) supports wildlife censuses by matching individuals across images, but upstream classifiers must first determine which detections are usable. Viewpoint (VP) classification groups detections by the visible side so that only same-side annotations are compared. Cen...
+2. **Key Technical Contributions:** Contributions
+Our main contributions are:
+1. A modular pipeline combining SAM3 segmentation, frozen DINOv3 em-
+beddings, and lightweight attribute classifiers. New imagery is encoded once;
+for each input variant, only a feature standardizer and lightweight classifier
+are fitted on CPU, without fine-tuning the visual backbone.
+2. A systematic data-efficiency analysis across eight species, seven public
+datasets, 13 task settings, 12 training fractions, and five folds. Our approach
+reaches within 0.03 of its full-training macro F1 with 66–1,560 labels. When
+both approaches use the same masked or unmasked crops, it reaches a shared
+target with fewer labels in 10 of 13 settings, ties the CNN in two, and requires
+morelabelsinone.Itsfull-dataF1ish
+3. **Methodology & Architecture:** Categories: cs.CV, cs.AI. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** Published on 2026-12-09. Detailed empirical evaluation provided in full manuscript.
 5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
 
 ---
 
-### [AgenticSCR: An Autonomous Agentic Secure Code Review for Immature Vulnerabilities Detection](http://arxiv.org/abs/2601.19138v2)
-**arXiv ID:** `2601.19138v2` | **PDF:** [View PDF](https://arxiv.org/pdf/2601.19138v2) | **Published:** 2026-01-27
-**Authors:** Wachiraphan Charoenwet, Kla Tantithamthavorn, Patanamon Thongtanunam, Hong Yi Lin, Minwoo Jeong et al.
+### [How Many Failures Make a Problem Hard? Sampling-Aware Filter-by-Failure Benchmark Construction](http://arxiv.org/abs/2612.14233v1)
+**arXiv ID:** `2612.14233v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.14233v1) | **Published:** 2026-12-09
+**Authors:** Abhishek Anand
 
 #### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** Secure code review is critical during pre-integration, where Atlassian developers rely on lightweight analysis tools, while deep security assessment is deferred to later stages, delaying feedback and increasing remediation costs. Existing static analyzers are often noisy and struggle with context-de...
-2. **Key Technical Contributions:** From Abstract: pendent or partially manifested vulnerabilities, while static large language model (LLM) reviewers are constrained by context windows and lack tool interaction. Agentic AI, which combines LLMs with code navigation, shows promise; however, its effectiveness for early-stage secure code review remains 
-3. **Methodology & Architecture:** Categories: cs.CR, cs.AI, cs.LG, cs.SE. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-01-27. Detailed empirical evaluation provided in full manuscript.
+1. **Core Problem & Thesis:** A common way to build a hard benchmark is to keep only problems a reference model fails. When the model samples its answers, one failure is weak evidence: on four open-weight models and up to 2,400 integer-key math problems, at 4k-8k token budgets where most failures are truncations, the reference m...
+2. **Key Technical Contributions:** From Abstract: odel's accuracy on the kept set with fresh attempts, which we call the residual accuracy, is still 15-24% on mixed pools (34% for one model on MATH-500 alone), and four failed attempts leave 4-5% (10%). Filtering below the evaluation token budget raises it: after one failed attempt at 4k tokens, the
+3. **Methodology & Architecture:** Categories: cs.LG, cs.CL. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** Published on 2026-12-09. Detailed empirical evaluation provided in full manuscript.
 5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
 
 ---
 
-### [Benchmarking Open-Ended Multi-Agent Coordination in Language Agents](http://arxiv.org/abs/2606.08340v2)
-**arXiv ID:** `2606.08340v2` | **PDF:** [View PDF](https://arxiv.org/pdf/2606.08340v2) | **Published:** 2026-06-06
-**Authors:** Kale-ab Abebe Tessera, Andras Szecsenyi, Cameron Barker, Alexander Rutherford, Davide Paglieri et al.
+### [FreeGround: Unifying 3D Free-Space and Object Grounding with Gaussian Mixture Models](http://arxiv.org/abs/2612.14271v1)
+**arXiv ID:** `2612.14271v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.14271v1) | **Published:** 2026-12-09
+**Authors:** Omar Alama, Rajesh Padgilwar, Anthony Tan, Omid Alizadeh, Sebastian Scherer et al.
 
 #### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** As language models are increasingly deployed as autonomous agents, they must coordinate with others over long horizons in open-ended interactive tasks. Yet existing evaluations rarely test these demands together, focusing instead on single-agent tasks, short interactions, or highly structured multi-...
-2. **Key Technical Contributions:** From Abstract: agent settings. We introduce $alem$, a JAX-based benchmark for open-ended multi-agent coordination built on Craftax-like dynamics. Alem embeds procedurally generated coordination tasks, soft specialisation, communication, and controllable coordination difficulty into a long-horizon survival world wi
-3. **Methodology & Architecture:** Categories: cs.AI, cs.LG, cs.MA. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-06-06. Detailed empirical evaluation provided in full manuscript.
+1. **Core Problem & Thesis:** Grounding natural language in 3D space is a key enabler for embodied intelligence, augmented reality, and other computer vision applications. Yet 3D grounding methods mostly focus on objects, and fail to ground free space and surfaces (e.g., "the space behind the sofa"), which are crucial for search...
+2. **Key Technical Contributions:** From Abstract: , cleaning, and object placement tasks. The few methods for free-space grounding predict points in a single image, thus failing to reason beyond occlusions. We present FreeGround, a multi-modal large language model that unifies grounding of free space, surfaces, and objects in 3D from multi-view ima
+3. **Methodology & Architecture:** Categories: cs.CV, cs.CL, cs.RO. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** Published on 2026-12-09. Detailed empirical evaluation provided in full manuscript.
 5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
 
 ---
 
-### [From Single Chatbots to Governed Agent Ecosystems: An Agentic AI Pattern Catalogue and Orchestration Framework for Mission-Critical Hospital Information Management Systems](http://arxiv.org/abs/2608.07627v1)
-**arXiv ID:** `2608.07627v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2608.07627v1) | **Published:** 2026-08-07
-**Authors:** Manideep Dhar, Ritwik Singh, Sharat Chandra Kumar Manikonda
+### [ATLAS: Agentic Template-Centric Log Search for Interactive Root Cause Analysis](http://arxiv.org/abs/2612.14245v1)
+**arXiv ID:** `2612.14245v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.14245v1) | **Published:** 2026-12-09
+**Authors:** Sayantan Pal, Arpit Mittal, Hezhi Xie, Ayush Kumar, Sean Noh et al.
 
 #### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** Hospitals are racing to embed AI, while coping with the surge in adaptation of the technology in other industries, into the triage management, documentation, scheduling, and revenue-cycle workflows, yet most deployments remain as fragmented pilots that stall at the edge of production, exposing patie...
-2. **Key Technical Contributions:** From Abstract: nts and institutions to operational fragility, ungoverned risk, and mounting technical debt. At the same time, the global AI-in-healthcare market is projected to exceed nearly USD 1 trillion by 2034, according to the report of Fortune Business Insights, amplifying the financial consequences of archi
-3. **Methodology & Architecture:** Categories: cs.AI, cs.CL, cs.LG, cs.MA. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-08-07. Detailed empirical evaluation provided in full manuscript.
-5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
-
----
-
-### [Towards Verifiable Multimodal Deep Research: A Multi-Agent Harness for Interleaved Report Generation](http://arxiv.org/abs/2605.29861v2)
-**arXiv ID:** `2605.29861v2` | **PDF:** [View PDF](https://arxiv.org/pdf/2605.29861v2) | **Published:** 2026-05-28
-**Authors:** Chenghao Zhang, Guanting Dong, Yufan Liu, Tong Zhao, Xiaoxi Li et al.
-
-#### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** Large Language Models (LLMs) have advanced autonomous agents from deep search, which retrieves concise factual answers, to deep research, which synthesizes scattered evidence into long-form reports. However, verifiable multimodal deep research remains challenging due to open-ended synthesis without ...
-2. **Key Technical Contributions:** From Abstract: deterministic ground truth and the need to interleave textual arguments with visual evidence. We propose Ptah, a multi-agent harness for interleaved report generation. Ptah orchestrates the lifecycle from user query to rendered web report through planning, research, and writing stages, where special
-3. **Methodology & Architecture:** Categories: cs.CL, cs.AI. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-05-28. Detailed empirical evaluation provided in full manuscript.
-5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
-
----
-
-### [An Empirical Study of Multi-Agent Collaboration for Automated Research](http://arxiv.org/abs/2603.29632v3)
-**arXiv ID:** `2603.29632v3` | **PDF:** [View PDF](https://arxiv.org/pdf/2603.29632v3) | **Published:** 2026-03-31
-**Authors:** Yang Shen, Zhenyi Yi, Ziyi Zhao, Lijun Sun, Dongyang Li et al.
-
-#### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** As AI agents evolve, the community is rapidly shifting from single Large Language Models (LLMs) to Multi-Agent Systems (MAS) to overcome cognitive bottlenecks in automated research. However, the optimal multi-agent coordination framework for these autonomous agents remains largely unexplored. In thi...
-2. **Key Technical Contributions:** From Abstract: s paper, we present a systematic empirical study investigating the comparative efficacy of distinct multi-agent structures for automated machine learning optimization. Utilizing a rigorously controlled, execution-based testbed equipped with Git worktree isolation and explicit global memory, we bench
-3. **Methodology & Architecture:** Categories: cs.MA, cs.AI. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-03-31. Detailed empirical evaluation provided in full manuscript.
-5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
-
----
-
-### [Security Considerations for Multi-agent Systems](http://arxiv.org/abs/2603.09002v2)
-**arXiv ID:** `2603.09002v2` | **PDF:** [View PDF](https://arxiv.org/pdf/2603.09002v2) | **Published:** 2026-03-09
-**Authors:** Tam Nguyen, Moses Ndebugre, Dheeraj Arremsetty
-
-#### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** Multi-agent artificial intelligence systems or MAS are systems of autonomous agents that exercise delegated tool authority, share persistent memory, and coordinate via inter-agent communication. MAS introduces qualitatively distinct security vulnerabilities from those documented for singular AI mode...
-2. **Key Technical Contributions:** From Abstract: ls. Existing security and governance frameworks were not designed for these emerging attack surfaces. This study systematically characterizes the threat landscape of MAS and quantitatively evaluates 16 security frameworks for AI against it. A four-phase methodology is proposed: constructing a deep t
-3. **Methodology & Architecture:** Categories: cs.CR, cs.AI. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-03-09. Detailed empirical evaluation provided in full manuscript.
-5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
-
----
-
-### [MASBench: Benchmarking LLM-based Multi-Agent Collaboration under Partial Observability](http://arxiv.org/abs/2610.04672v2)
-**arXiv ID:** `2610.04672v2` | **PDF:** [View PDF](https://arxiv.org/pdf/2610.04672v2) | **Published:** 2026-10-03
-**Authors:** Qizhi Chu, Zekai Yu, Sijie Wen, Yang Liu, Chen Qian et al.
-
-#### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** Large language models (LLMs) have progressively evolved into the core of autonomous agents. Building on this progress, LLM-based multi-agent systems (MAS) coordinate multiple agents into a synergistic team to accomplish complex tasks that exceed the capabilities of individual agents. The effectivene...
-2. **Key Technical Contributions:** From Abstract: ss of such systems depends not only on the agents themselves, but also on how collaboration mechanisms are designed and organized. Note that real-world collaboration is typically partially observable, where each agent can only access partial information about the environment due to physical or priva
+1. **Core Problem & Thesis:** System logs provide critical observability into modern software environments, yet extracting actionable insights is increasingly impeded by the rigidity of standard retrieval methods. Engineers are currently forced to rely on keyword-driven searches that lack semantic flexibility, making debugging w...
+2. **Key Technical Contributions:** From Abstract: orkflows vulnerable to log evolution and ineffective when diagnosing unprecedented failure modes. We present ATLAS, an agentic, template-centric log search framework that treats log templates rather than raw log lines as the fundamental retrieval unit. ATLAS combines compact embedding models with hy
 3. **Methodology & Architecture:** Categories: cs.AI. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-10-03. Detailed empirical evaluation provided in full manuscript.
+4. **Key Results & Findings:** Published on 2026-12-09. Detailed empirical evaluation provided in full manuscript.
 5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
 
 ---
 
-### [VirusCascade: Hijacking Collaborative Reflection in LLM-Powered Recommender Agents](http://arxiv.org/abs/2609.38270v2)
-**arXiv ID:** `2609.38270v2` | **PDF:** [View PDF](https://arxiv.org/pdf/2609.38270v2) | **Published:** 2026-09-29
-**Authors:** Yurong Hao, Wen Zhou, Guowei Guan, Tiantong Wu, Fuyao Zhang et al.
+### [Variance-Aware Sequence Policy Optimization](http://arxiv.org/abs/2612.14253v1)
+**arXiv ID:** `2612.14253v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.14253v1) | **Published:** 2026-12-09
+**Authors:** Fangxun Shu, Yue Liao, Lei Zhang, Yongjie Ye, Haiyang Guo et al.
 
 #### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** Advancing beyond traditional static scoring models, LLM-powered agentic recommender systems (LLM-ARS) instantiate users and items as autonomous agents, whose semantic states are dynamically refined through a recurrent process known as collaborative reflection. While this mechanism improves recommend...
-2. **Key Technical Contributions:** From Abstract: ation quality, it simultaneously introduces a systemic vulnerability: adversarial evidence injected into a single agent can be rationalised into a legitimate preference narrative, written back into memory, and propagated to other agents through interaction contexts. We term the local rationalisation
-3. **Methodology & Architecture:** Categories: cs.CR, cs.LG, cs.MA. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-09-29. Detailed empirical evaluation provided in full manuscript.
+1. **Core Problem & Thesis:** Eliciting complex visual reasoning capabilities in VLMs via Reinforcement Learning is uniquely challenging due to the extreme heterogeneity of multimodal prompts. Existing policy optimization algorithms such as DAPO and GSPO fundamentally rely on static mechanisms to constrain policy updates. We ide...
+2. **Key Technical Contributions:** From Abstract: ntify this as a critical \textit{Static Dilemma}: applying the exact same clipping range across all prompts completely ignores the drastic variations in task difficulty. Consequently, this rigid boundary truncates valuable exploration on complex tasks, while failing to suppress noisy updates on simp
+3. **Methodology & Architecture:** Categories: cs.LG, cs.CL. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** Conclusion
+We identified the Static Dilemma in visual reasoning and
+proposed Variance-Aware Sequence Policy Optimization
+(VA-SPO), which modulates the trust region using the
+model’s real-time policy-ratio variance. Across challenging
+multimodalreasoningbenchmarks,VA-SPOconsistentlyim-
+provesoverthesymmetricGSPObaseline,andtheadvantage
+both scales with model capacity and transfers to text-only
+reasoning. These results indicate that dynamic asymmetric
+clipping preserves exploratory logic on hard prompts while
+suppressingnoisyupdatesoneasyones,apracticaldirection
+for multimodal reinforcement learning.
+5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
+
+---
+
+### [ReaDMi: Task-Aware Optimization of Reasoning Data Mixtures for Large Language Model Post-Training](http://arxiv.org/abs/2612.14277v1)
+**arXiv ID:** `2612.14277v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.14277v1) | **Published:** 2026-12-09
+**Authors:** Gautam Singh, Kowshik Thopalli, Shashank Kushwaha, James Diffenderfer, Bhavya Kailkhura
+
+#### 5-Point Executive Dossier:
+1. **Core Problem & Thesis:** Although post-training on reasoning data has become a standard approach for improving the task-solving ability of large language models, it remains unclear what constitutes the right reasoning data mixture for a given target task. Prior work on data-mixture optimization has largely focused on pretra...
+2. **Key Technical Contributions:** From Abstract: ining, while optimizing reasoning data for post-training remains underexplored. In this work, we propose ReaDMi, a reasoning data mixture optimization approach that performs task-conditioned mixture-optimization over multiple attributes of reasoning data, such as domain and reasoning-trace length. W
+3. **Methodology & Architecture:** Categories: cs.LG. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** Published on 2026-12-09. Detailed empirical evaluation provided in full manuscript.
+5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
+
+---
+
+### [Rolling KV Caches for Efficient Streaming Inference of Time-Series Foundation Models](http://arxiv.org/abs/2612.14237v1)
+**arXiv ID:** `2612.14237v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.14237v1) | **Published:** 2026-12-09
+**Authors:** Xiaojian Zhang, Shaoxu Song, Jianmin Wang
+
+#### 5-Point Executive Dossier:
+1. **Core Problem & Thesis:** Time-series foundation models provide accurate zero-shot forecasts, but streaming inference is expensive because each arrival slides the input by one patch while conventional inference re-encodes the entire window. Append-only language-model KV caching is inapplicable because a slide also evicts the...
+2. **Key Technical Contributions:** From Abstract:  oldest patch and leaves the surviving states stale. We introduce a rolling KV cache that treats cross-window reuse as bounded staleness. Per-layer KV states reside in a ring buffer; each fast update evicts one slot, retains the survivors, and encodes only the new patch, while a full refresh every $
+3. **Methodology & Architecture:** Categories: cs.AI. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** CONCLUSION
+Rolling KV encodes one arriving patch between full refreshes. The
+period limits cache age and, under the stated assumptions, forecast
+deviation. Longer histories pay off when they improve forecasts and
+dominate encoding time. On Weather, four times more history at
+the same latency budget reduces MSE by 17%. On held-out ETTm2
+targets, 𝑅 = 256 gives a 1.08× speedup over StreamingLLM with a
+0.17% increase in raw MSE. On 64 Solar streams, rolling is 3.18×
+faster than StreamingLLM with 1.08% lower raw MSE across two
+blocks. Jointly selecting context and refresh period requires timing
+complete cycles and scoring held-out targets.
+ACKNOWLEDGMENTS
+This work is supported in part by the National Science and Technol-
+ogy Major Project (2026
+5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
+
+---
+
+### [Average Forgetting Hides Individual Leaks: Risk-Sensitive Constrained Unlearning for Language Models](http://arxiv.org/abs/2612.14254v1)
+**arXiv ID:** `2612.14254v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.14254v1) | **Published:** 2026-12-09
+**Authors:** Junyi Chi
+
+#### 5-Point Executive Dossier:
+1. **Core Problem & Thesis:** Machine unlearning for language models typically optimizes average forgetting losses, yet individual items may remain highly extractable. Across synthetic corporate secrets and the TOFU benchmark, we show that models unlearned by NPO, GradDiff, and recent distributionally robust methods can exhibit ...
+2. **Key Technical Contributions:** From Abstract: mean forget negative log-likelihood above that of a retrained reference while still disclosing individual items under stochastic decoding. We propose Risk-Sensitive Unlearning (RSU), a reference-free framework that minimizes retain loss subject to an explicit budget on aggregated per-item disclosure
+3. **Methodology & Architecture:** Categories: cs.LG, cs.AI. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** Published on 2026-12-09. Detailed empirical evaluation provided in full manuscript.
+5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
+
+---
+
+### [BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection](http://arxiv.org/abs/2612.14246v1)
+**arXiv ID:** `2612.14246v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.14246v1) | **Published:** 2026-12-09
+**Authors:** Xinlong Xu, Leiming Yan
+
+#### 5-Point Executive Dossier:
+1. **Core Problem & Thesis:** Graph Retrieval-Augmented Generation (GraphRAG) can expose source text that was not itself ranked for query relevance. Prior attacks on conventional RAG target passage retrieval or answer generation, while attacks on GraphRAG typically target graph knowledge or reasoning. By formalizing GraphRAG ret...
+2. **Key Technical Contributions:** contributions:
+• We analyze GraphRAG at its retrieval interfaces and un-
+cover a shared failure: the graph object that earns rele-
+vance can differ from the text exposed to the LLM.
+• We introduce BadCarrier, a query-aware black-box at-
+arXiv:2612.14246v1  [cs.CL]  9 Dec 2026
+tack that assigns retrieval to a routing block and prompt
+delivery to a co-located prompt block.
+• Across the original Microsoft GraphRAG and two recent
+state-of-the-art systems (HippoRAG 2 and PropRAG) on
+twoofthemostwidelyusedpublicmulti-hopQAbench-
+marksinGraphRAGresearch(HotpotQAand2WikiMul-
+tiHopQA), BadCarrier attains a 52.1–92.9% attack suc-
+cessrate(ASR)intheGPT-4o-minimarkertask,exceed-
+ing the strongest baseline by 3.8–45.8 points. Interface
+measurementsandab
+3. **Methodology & Architecture:** Categories: cs.CL, cs.IR. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** Published on 2026-12-09. Detailed empirical evaluation provided in full manuscript.
 5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
 
 ---
