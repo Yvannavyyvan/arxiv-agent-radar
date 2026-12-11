@@ -1,199 +1,179 @@
 # arXiv AI & Computer Science Research Radar
-**Generated:** 2026-12-10 02:04:44 UTC
+**Generated:** 2026-12-11 05:04:44 UTC
 **Target Categories:** cs.AI, cs.LG, cs.CL, cs.CV, cs.RO, cs.MA, cs.NE, stat.ML, cs.SE, cs.CR, cs.DC, cs.IR
 **High-Yield Papers Analyzed:** 10
 
 ---
 
-### [Agent Capability as a Resource: Feasibility-Oriented Neural Auction for Capability-aware Task Allocation in the Internet of Agents](http://arxiv.org/abs/2612.14229v1)
-**arXiv ID:** `2612.14229v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.14229v1) | **Published:** 2026-12-09
-**Authors:** Yongju Tong, Jiawen Kang, Ying-Jun Angela Zhang, Jianhang Tang, Xiaohuan Li et al.
+### [MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](http://arxiv.org/abs/2612.17347v1)
+**arXiv ID:** `2612.17347v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.17347v1) | **Published:** 2026-12-10
+**Authors:** Kartik Narayan, Tian Cao, Zhen Yang, Peng Zhou, Vishal M. Patel et al.
 
 #### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** The Internet of Agents (IoA) enables heterogeneous autonomous agents to collaborate and execute distributed tasks through wired/wireless connectivity. Unlike conventional resource orchestration, task execution in IoA depends on both wireless communication and computing resources and agent-specific p...
-2. **Key Technical Contributions:** From Abstract: erception, reasoning, and execution capabilities. Therefore, we propose a new resource-capability-aware task allocation framework for heterogeneous IoA networks. We jointly characterize the physical resources and capabilities of agents through resource-capability profiles and model task requirements
-3. **Methodology & Architecture:** Categories: cs.NI, cs.LG. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** CONCLUSION
-In this paper, we proposed a resource-capability-aware task
-allocation framework for heterogeneous IoA, jointly charac-
-terizing communication, computation, and memory resources
-together with perception, reasoning, and execution capabili-
-ties. We developed a feasibility-oriented neural unit-demand
-auction that incorporates auction platform-verified resource-
-capability feasibility into randomized allocation and payment
-learning. To improve regret estimation during training, we
-further designed a hybrid multi-start best-misreport search
-combining diverse initialization, gradient-based refinement,
-and derivative-free exploration. Experiments on a common
-realistic test set showed that the proposed method substan-
-tially reduced emp
+1. **Core Problem & Thesis:** Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and re...
+2. **Key Technical Contributions:** From Abstract: asoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-centric, using images primarily as retrieval cues rather than integral components of reasoning. This setup fails to capture challenges such as cross-image evidence aggregation, visual disambiguation, 
+3. **Methodology & Architecture:** Categories: cs.CV, cs.AI, cs.IR. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** Published on 2026-12-10. Detailed empirical evaluation provided in full manuscript.
 5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
 
 ---
 
-### [Data-Efficient Attribute Classification for Wildlife Re-Identification with Vision Foundation Models](http://arxiv.org/abs/2612.14262v1)
-**arXiv ID:** `2612.14262v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.14262v1) | **Published:** 2026-12-09
-**Authors:** Ankit Kumar Upadhyay, Fedor Zolotarev, Ekaterina Nepovinnykh, David Kimiti, Martha Fischer et al.
+### [On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models](http://arxiv.org/abs/2612.17319v1)
+**arXiv ID:** `2612.17319v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.17319v1) | **Published:** 2026-12-10
+**Authors:** Tommaso Green, Ava Batchkala, Henry Conklin, Seraphina Goldfarb-Tarrant
 
 #### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** Photographic re-identification (re-ID) supports wildlife censuses by matching individuals across images, but upstream classifiers must first determine which detections are usable. Viewpoint (VP) classification groups detections by the visible side so that only same-side annotations are compared. Cen...
-2. **Key Technical Contributions:** Contributions
-Our main contributions are:
-1. A modular pipeline combining SAM3 segmentation, frozen DINOv3 em-
-beddings, and lightweight attribute classifiers. New imagery is encoded once;
-for each input variant, only a feature standardizer and lightweight classifier
-are fitted on CPU, without fine-tuning the visual backbone.
-2. A systematic data-efficiency analysis across eight species, seven public
-datasets, 13 task settings, 12 training fractions, and five folds. Our approach
-reaches within 0.03 of its full-training macro F1 with 66–1,560 labels. When
-both approaches use the same masked or unmasked crops, it reaches a shared
-target with fewer labels in 10 of 13 settings, ties the CNN in two, and requires
-morelabelsinone.Itsfull-dataF1ish
+1. **Core Problem & Thesis:** On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been reported to match or outperform reinforcement learning with verifiable rewards, such...
+2. **Key Technical Contributions:** From Abstract:  as GRPO, while producing much shorter reasoning. However, on some tasks OPSD cuts reasoning so aggressively that accuracy drops sharply, a phenomenon called thinking collapse. Using the framework of usable, or $\mathcal{V}$-, information, we find that the longer and more relevant to the answer the 
+3. **Methodology & Architecture:** Categories: cs.LG, cs.AI, cs.CL. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** Published on 2026-12-10. Detailed empirical evaluation provided in full manuscript.
+5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
+
+---
+
+### [Agentic Video Motion Editing with Point Tracks](http://arxiv.org/abs/2612.17336v1)
+**arXiv ID:** `2612.17336v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.17336v1) | **Published:** 2026-12-10
+**Authors:** Cheng-De Fan, Mian-Heng Shan, Ming-Lun Lee, Kun-Ru Wu, Yu-Chee Tseng et al.
+
+#### 5-Point Executive Dossier:
+1. **Core Problem & Thesis:** Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and v...
+2. **Key Technical Contributions:** From Abstract: ideo generation models struggle with these tasks. We present an agentic framework for text-driven video motion editing. First, a coding agent measures the motion of the source video as point tracks with vision tools and writes code that turns these source tracks into target tracks for the prompt. We
 3. **Methodology & Architecture:** Categories: cs.CV, cs.AI. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-12-09. Detailed empirical evaluation provided in full manuscript.
+4. **Key Results & Findings:** Limitations
+Objects that are small in the source video can become blurry
+after the edit when they move fast. Fig. 13 shows an exam-
+ple.
+26
 5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
 
 ---
 
-### [How Many Failures Make a Problem Hard? Sampling-Aware Filter-by-Failure Benchmark Construction](http://arxiv.org/abs/2612.14233v1)
-**arXiv ID:** `2612.14233v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.14233v1) | **Published:** 2026-12-09
-**Authors:** Abhishek Anand
+### [Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators](http://arxiv.org/abs/2612.17285v1)
+**arXiv ID:** `2612.17285v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.17285v1) | **Published:** 2026-12-10
+**Authors:** Qianqi Yan, Jinru Han, Kaizhi Zheng, Yuhang Gan, Xin Eric Wang
 
 #### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** A common way to build a hard benchmark is to keep only problems a reference model fails. When the model samples its answers, one failure is weak evidence: on four open-weight models and up to 2,400 integer-key math problems, at 4k-8k token budgets where most failures are truncations, the reference m...
-2. **Key Technical Contributions:** From Abstract: odel's accuracy on the kept set with fresh attempts, which we call the residual accuracy, is still 15-24% on mixed pools (34% for one model on MATH-500 alone), and four failed attempts leave 4-5% (10%). Filtering below the evaluation token budget raises it: after one failed attempt at 4k tokens, the
-3. **Methodology & Architecture:** Categories: cs.LG, cs.CL. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-12-09. Detailed empirical evaluation provided in full manuscript.
+1. **Core Problem & Thesis:** Image and video generators are increasingly tested as visual reasoners: given a problem as an image, they must generate the answer. When they succeed, it is unclear whether the reasoning happened in pixels or in words, and when they fail, whether they lacked the answer or the ability to draw it. We ...
+2. **Key Technical Contributions:** From Abstract: separate these cases with PixelProbe, a diagnostic suite curated from existing benchmarks: 1,800 problems from ten benchmarks, from text-only math to visual math to mazes, ARC and Queens, posed in paired views: solve and draw the answer, draw an answer we give, and answer in the model's own words. W
+3. **Methodology & Architecture:** Categories: cs.CV, cs.AI. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** Published on 2026-12-10. Detailed empirical evaluation provided in full manuscript.
 5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
 
 ---
 
-### [FreeGround: Unifying 3D Free-Space and Object Grounding with Gaussian Mixture Models](http://arxiv.org/abs/2612.14271v1)
-**arXiv ID:** `2612.14271v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.14271v1) | **Published:** 2026-12-09
-**Authors:** Omar Alama, Rajesh Padgilwar, Anthony Tan, Omid Alizadeh, Sebastian Scherer et al.
+### [Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?](http://arxiv.org/abs/2612.17333v1)
+**arXiv ID:** `2612.17333v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.17333v1) | **Published:** 2026-12-10
+**Authors:** Jiacheng Zhu, Yuxiang Wei, Fred Zhang, Kilian Lieret, John Yang et al.
 
 #### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** Grounding natural language in 3D space is a key enabler for embodied intelligence, augmented reality, and other computer vision applications. Yet 3D grounding methods mostly focus on objects, and fail to ground free space and surfaces (e.g., "the space behind the sofa"), which are crucial for search...
-2. **Key Technical Contributions:** From Abstract: , cleaning, and object placement tasks. The few methods for free-space grounding predict points in a single image, thus failing to reason beyond occlusions. We present FreeGround, a multi-modal large language model that unifies grounding of free space, surfaces, and objects in 3D from multi-view ima
-3. **Methodology & Architecture:** Categories: cs.CV, cs.CL, cs.RO. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-12-09. Detailed empirical evaluation provided in full manuscript.
-5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
-
----
-
-### [ATLAS: Agentic Template-Centric Log Search for Interactive Root Cause Analysis](http://arxiv.org/abs/2612.14245v1)
-**arXiv ID:** `2612.14245v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.14245v1) | **Published:** 2026-12-09
-**Authors:** Sayantan Pal, Arpit Mittal, Hezhi Xie, Ayush Kumar, Sean Noh et al.
-
-#### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** System logs provide critical observability into modern software environments, yet extracting actionable insights is increasingly impeded by the rigidity of standard retrieval methods. Engineers are currently forced to rely on keyword-driven searches that lack semantic flexibility, making debugging w...
-2. **Key Technical Contributions:** From Abstract: orkflows vulnerable to log evolution and ineffective when diagnosing unprecedented failure modes. We present ATLAS, an agentic, template-centric log search framework that treats log templates rather than raw log lines as the fundamental retrieval unit. ATLAS combines compact embedding models with hy
+1. **Core Problem & Thesis:** AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-F...
+2. **Key Technical Contributions:** From Abstract: rontier-Lab (MFL), a benchmark that emulates the development loop of frontier models. Our benchmark consists of 29 long-horizon, open-ended research tasks on large-scale architectures, realistic LLM training stacks and an 8-GPU node. Key to the realism and difficulty of the benchmark is \emph{chain-
 3. **Methodology & Architecture:** Categories: cs.AI. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-12-09. Detailed empirical evaluation provided in full manuscript.
+4. **Key Results & Findings:** Published on 2026-12-10. Detailed empirical evaluation provided in full manuscript.
 5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
 
 ---
 
-### [Variance-Aware Sequence Policy Optimization](http://arxiv.org/abs/2612.14253v1)
-**arXiv ID:** `2612.14253v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.14253v1) | **Published:** 2026-12-09
-**Authors:** Fangxun Shu, Yue Liao, Lei Zhang, Yongjie Ye, Haiyang Guo et al.
+### [MAGE: Metric Agentic Geometry Estimation using Accidental Rulers](http://arxiv.org/abs/2612.17342v1)
+**arXiv ID:** `2612.17342v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.17342v1) | **Published:** 2026-12-10
+**Authors:** Guangzhao He, Linyi Jin, Pratul P. Srinivasan, Hadar Averbuch-Elor, Wei-Chiu Ma et al.
 
 #### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** Eliciting complex visual reasoning capabilities in VLMs via Reinforcement Learning is uniquely challenging due to the extreme heterogeneity of multimodal prompts. Existing policy optimization algorithms such as DAPO and GSPO fundamentally rely on static mechanisms to constrain policy updates. We ide...
-2. **Key Technical Contributions:** From Abstract: ntify this as a critical \textit{Static Dilemma}: applying the exact same clipping range across all prompts completely ignores the drastic variations in task difficulty. Consequently, this rigid boundary truncates valuable exploration on complex tasks, while failing to suppress noisy updates on simp
-3. **Methodology & Architecture:** Categories: cs.LG, cs.CL. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Conclusion
-We identified the Static Dilemma in visual reasoning and
-proposed Variance-Aware Sequence Policy Optimization
-(VA-SPO), which modulates the trust region using the
-model’s real-time policy-ratio variance. Across challenging
-multimodalreasoningbenchmarks,VA-SPOconsistentlyim-
-provesoverthesymmetricGSPObaseline,andtheadvantage
-both scales with model capacity and transfers to text-only
-reasoning. These results indicate that dynamic asymmetric
-clipping preserves exploratory logic on hard prompts while
-suppressingnoisyupdatesoneasyones,apracticaldirection
-for multimodal reinforcement learning.
+1. **Core Problem & Thesis:** Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately requires large amounts of real-world data, which are difficult to collect outside of controlled ind...
+2. **Key Technical Contributions:** From Abstract: oor environments or driving vehicles. As a result, current metric depth estimators rely heavily on synthetic datasets or narrow sensor domains, causing severe generalization errors when applied to arbitrary and unconstrained real-world inputs. In this work, we unlock vast quantities of in-the-wild s
+3. **Methodology & Architecture:** Categories: cs.CV. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** Limitations
+Our agent accepts 7.1% of the monocular evaluation images
+and 18% of the videos. This is because most scenes lack
+enough accidental rulers with retrievable sizes, so their met-
+ric scale cannot be reliably labeled from the image alone.
+The agent acts as a filter and accepts an image only when
+its posterior scale variance is below a threshold, so it selects
+27
+0.0 s
+ 2.3 s
+ 3.8 s
+ 5.3 s
+1.37 m
+ 1.42 m
+ 1.38 m
+ 1.40 m
+0.0 s
+ 1.7 s
+ 2.7 s
+ 3.7 s
+1.78 m
+ 1.84 m
+ 1.76 m
+ 1.75 m
+Figure S11. Consistency across views. Each row shows four frames of one Internet video, in which the camera moves around a parked car.
+MAGE predicts the metric points of each frame independently, so no scale or camera is shared between frames. Below the frames
 5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
 
 ---
 
-### [ReaDMi: Task-Aware Optimization of Reasoning Data Mixtures for Large Language Model Post-Training](http://arxiv.org/abs/2612.14277v1)
-**arXiv ID:** `2612.14277v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.14277v1) | **Published:** 2026-12-09
-**Authors:** Gautam Singh, Kowshik Thopalli, Shashank Kushwaha, James Diffenderfer, Bhavya Kailkhura
+### [Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans](http://arxiv.org/abs/2612.17326v1)
+**arXiv ID:** `2612.17326v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.17326v1) | **Published:** 2026-12-10
+**Authors:** Nataliya Kosmyna, Eugene Hauptmann, Diane Balallo, Pattie Maes
 
 #### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** Although post-training on reasoning data has become a standard approach for improving the task-solving ability of large language models, it remains unclear what constitutes the right reasoning data mixture for a given target task. Prior work on data-mixture optimization has largely focused on pretra...
-2. **Key Technical Contributions:** From Abstract: ining, while optimizing reasoning data for post-training remains underexplored. In this work, we propose ReaDMi, a reasoning data mixture optimization approach that performs task-conditioned mixture-optimization over multiple attributes of reasoning data, such as domain and reasoning-trace length. W
-3. **Methodology & Architecture:** Categories: cs.LG. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-12-09. Detailed empirical evaluation provided in full manuscript.
+1. **Core Problem & Thesis:** Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency. Cognitively, there is a tax on all information we input, output, process, keep, remember, an...
+2. **Key Technical Contributions:** From Abstract: d even when we forget. We built tools to help ourselves with all types of cognitive tasks, from students who are learning to older adults living with neurodegenerative diseases such as Alzheimer's or other forms of dementia. The distribution of our cognitive efforts around how we process information
+3. **Methodology & Architecture:** Categories: cs.HC, cs.AI. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** Published on 2026-12-10. Detailed empirical evaluation provided in full manuscript.
 5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
 
 ---
 
-### [Rolling KV Caches for Efficient Streaming Inference of Time-Series Foundation Models](http://arxiv.org/abs/2612.14237v1)
-**arXiv ID:** `2612.14237v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.14237v1) | **Published:** 2026-12-09
-**Authors:** Xiaojian Zhang, Shaoxu Song, Jianmin Wang
+### [ATLAS: Agentic ASR Tuning for Research Labor Scaling](http://arxiv.org/abs/2612.17287v1)
+**arXiv ID:** `2612.17287v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.17287v1) | **Published:** 2026-12-10
+**Authors:** Masao Someki, Samuele Cornell, Kuang-Da Wang, Shinji Watanabe
 
 #### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** Time-series foundation models provide accurate zero-shot forecasts, but streaming inference is expensive because each arrival slides the input by one patch while conventional inference re-encodes the entire window. Append-only language-model KV caching is inapplicable because a slide also evicts the...
-2. **Key Technical Contributions:** From Abstract:  oldest patch and leaves the surviving states stale. We introduce a rolling KV cache that treats cross-window reuse as bounded staleness. Per-layer KV states reside in a ring buffer; each fast update evicts one slot, retains the survivors, and encodes only the new patch, while a full refresh every $
-3. **Methodology & Architecture:** Categories: cs.AI. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** CONCLUSION
-Rolling KV encodes one arriving patch between full refreshes. The
-period limits cache age and, under the stated assumptions, forecast
-deviation. Longer histories pay off when they improve forecasts and
-dominate encoding time. On Weather, four times more history at
-the same latency budget reduces MSE by 17%. On held-out ETTm2
-targets, 𝑅 = 256 gives a 1.08× speedup over StreamingLLM with a
-0.17% increase in raw MSE. On 64 Solar streams, rolling is 3.18×
-faster than StreamingLLM with 1.08% lower raw MSE across two
-blocks. Jointly selecting context and refresh period requires timing
-complete cycles and scoring held-out targets.
-ACKNOWLEDGMENTS
-This work is supported in part by the National Science and Technol-
-ogy Major Project (2026
+1. **Core Problem & Thesis:** Multilingual automatic speech recognition (ASR) models now cover a wide range of languages, but adapting them to a specific low-resource language still requires substantial research labor. This labor does not scale easily, because adaptation to each new language remains dependent on human trial-and-...
+2. **Key Technical Contributions:** From Abstract: error. We tackle this bottleneck by introducing \textit{A}gentic ASR \textit{T}uning for Research \textit{LA}bor \textit{S}caling (\textit{ATLAS}), an open-source agent workflow built on ESPnet3 that automates iterative experimentation. Given a natural-language objective and an initial recipe, ATLAS
+3. **Methodology & Architecture:** Categories: cs.CL, eess.AS. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** Limitations
+The experiments also revealed two important limita-
+tions. First, ATLAS recovered from explicit execution fail-
+ures but struggled with silent semantic bugs. We observed
+this issue in a separate attempted extension using the
+OWSM V4 encoder-decoder model. The initial recipe did
+not correctly set the language ID, so the default value, En-
+glish, was used for all target languages. The training and
+decoding pipeline still executed, but the resulting WER
+values were high. Because the failure did not appear as
+a clear runtime error, ATLAS repeatedly tried alternative
+configurations without identifying the root cause. This bug
+had to be found and corrected by human inspection, and
+the affected OWSM V4 encoder-decoder experiments were
+
 5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
 
 ---
 
-### [Average Forgetting Hides Individual Leaks: Risk-Sensitive Constrained Unlearning for Language Models](http://arxiv.org/abs/2612.14254v1)
-**arXiv ID:** `2612.14254v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.14254v1) | **Published:** 2026-12-09
-**Authors:** Junyi Chi
+### [VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization](http://arxiv.org/abs/2612.17316v1)
+**arXiv ID:** `2612.17316v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.17316v1) | **Published:** 2026-12-10
+**Authors:** Gayatri Deshmukh, Onkar Susladkar, Kiet A. Nguyen, Muntasir Wahed, Halil Ertugrul Aktas et al.
 
 #### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** Machine unlearning for language models typically optimizes average forgetting losses, yet individual items may remain highly extractable. Across synthetic corporate secrets and the TOFU benchmark, we show that models unlearned by NPO, GradDiff, and recent distributionally robust methods can exhibit ...
-2. **Key Technical Contributions:** From Abstract: mean forget negative log-likelihood above that of a retrained reference while still disclosing individual items under stochastic decoding. We propose Risk-Sensitive Unlearning (RSU), a reference-free framework that minimizes retain loss subject to an explicit budget on aggregated per-item disclosure
-3. **Methodology & Architecture:** Categories: cs.LG, cs.AI. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-12-09. Detailed empirical evaluation provided in full manuscript.
+1. **Core Problem & Thesis:** Medical foundation model (FM) development faces a critical trade-off between semantically aligned multimodal models constrained by paired data and scalable scan-only models with weaker clinical grounding, compounded by volumetric anisotropy and the scarcity of paired scan-text data. To bridge this g...
+2. **Key Technical Contributions:** From Abstract: ap, we introduce VOLT, a 3D medical FM for high-fidelity volumetric tokenization trained through a two-stage report-free pretraining strategy. Stage-1 learns robust through-plane priors through Depth Shuffle reconstruction and discretizes latents into compact codewords using the proposed Additive Bi
+3. **Methodology & Architecture:** Categories: cs.CV. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** Published on 2026-12-10. Detailed empirical evaluation provided in full manuscript.
 5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
 
 ---
 
-### [BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection](http://arxiv.org/abs/2612.14246v1)
-**arXiv ID:** `2612.14246v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.14246v1) | **Published:** 2026-12-09
-**Authors:** Xinlong Xu, Leiming Yan
+### [Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning](http://arxiv.org/abs/2612.17312v1)
+**arXiv ID:** `2612.17312v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.17312v1) | **Published:** 2026-12-10
+**Authors:** Soham Lahiri, Bikash Santra
 
 #### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** Graph Retrieval-Augmented Generation (GraphRAG) can expose source text that was not itself ranked for query relevance. Prior attacks on conventional RAG target passage retrieval or answer generation, while attacks on GraphRAG typically target graph knowledge or reasoning. By formalizing GraphRAG ret...
-2. **Key Technical Contributions:** contributions:
-• We analyze GraphRAG at its retrieval interfaces and un-
-cover a shared failure: the graph object that earns rele-
-vance can differ from the text exposed to the LLM.
-• We introduce BadCarrier, a query-aware black-box at-
-arXiv:2612.14246v1  [cs.CL]  9 Dec 2026
-tack that assigns retrieval to a routing block and prompt
-delivery to a co-located prompt block.
-• Across the original Microsoft GraphRAG and two recent
-state-of-the-art systems (HippoRAG 2 and PropRAG) on
-twoofthemostwidelyusedpublicmulti-hopQAbench-
-marksinGraphRAGresearch(HotpotQAand2WikiMul-
-tiHopQA), BadCarrier attains a 52.1–92.9% attack suc-
-cessrate(ASR)intheGPT-4o-minimarkertask,exceed-
-ing the strongest baseline by 3.8–45.8 points. Interface
-measurementsandab
-3. **Methodology & Architecture:** Categories: cs.CL, cs.IR. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-12-09. Detailed empirical evaluation provided in full manuscript.
+1. **Core Problem & Thesis:** Domain-incremental learning (DIL) requires adapting to sequential domains without catastrophic forgetting or access to domain identities at inference. We propose ScePA, a rehearsal-free framework that integrates spherical prototype-based domain routing with parameter-efficient continual adaptation. ...
+2. **Key Technical Contributions:** From Abstract: First, our k-nearest-neighbor Domain Spherical Codebooks (kNN-DSC) identify domains by aggregating top-$k$ cosine similarities over spherical prototypes constructed from frozen DINOv3 features. Second, we introduce domain-specific low-rank adaptation of higher-order Chebyshev coefficients in a pretr
+3. **Methodology & Architecture:** Categories: cs.CV, cs.AI, cs.LG. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** Published on 2026-12-10. Detailed empirical evaluation provided in full manuscript.
 5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
 
 ---
