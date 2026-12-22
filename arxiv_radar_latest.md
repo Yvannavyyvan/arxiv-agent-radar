@@ -1,150 +1,150 @@
 # arXiv AI & Computer Science Research Radar
-**Generated:** 2026-12-21 20:39:52 UTC
+**Generated:** 2026-12-22 18:36:15 UTC
 **Target Categories:** cs.AI, cs.LG, cs.CL, cs.CV, cs.RO, cs.MA, cs.NE, stat.ML, cs.SE, cs.CR, cs.DC, cs.IR
 **High-Yield Papers Analyzed:** 10
 
 ---
 
-### [AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](http://arxiv.org/abs/2612.31345v1)
-**arXiv ID:** `2612.31345v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.31345v1) | **Published:** 2026-12-18
-**Authors:** Rui Li, Zexin He, Chengkai Jin, Zhi Hou, Xingang Pan
+### [LLM Agents Can Beat Commercial EDA Tool from Scratch](http://arxiv.org/abs/2612.35488v1)
+**arXiv ID:** `2612.35488v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.35488v1) | **Published:** 2026-12-21
+**Authors:** Ming Chen, Chengrui Gao, Rong-Xi Tan, Peng Xie, Ruo-Tong Chen et al.
 
 #### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper harness and an effect...
-2. **Key Technical Contributions:** From Abstract: ive self-training scheme. We design a harness comprising a complementary toolset, offering alternative perception and execution solutions in challenging tasks while remaining simple to learn. We further propose reflective fine-tuning (ReF$^2$T), a reflection-guided self-training method that improves
-3. **Methodology & Architecture:** Categories: cs.RO, cs.AI. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-12-18. Detailed empirical evaluation provided in full manuscript.
+1. **Core Problem & Thesis:** In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Language Model (LLM) agents can design and implement placement and routing algorithms from scratch withou...
+2. **Key Technical Contributions:** From Abstract: t existing EDA engines. To our knowledge, we are the first to show that the resulting tools can outperform both OpenROAD and a leading commercial flow. (1) Surpassing existing EDA tools. Guided solely by PPA and verification feedback, GPT-6.3-Astra develops separate C++ tools for seven RISC-V design
+3. **Methodology & Architecture:** Categories: cs.LG, cs.AI, cs.CE, cs.SE. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** Published on 2026-12-21. Detailed empirical evaluation provided in full manuscript.
 5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
 
 ---
 
-### [SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions](http://arxiv.org/abs/2612.31328v1)
-**arXiv ID:** `2612.31328v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.31328v1) | **Published:** 2026-12-18
-**Authors:** Ethan Mendes, Syrine Belakaria, Alan Ritter, Jennifer Neville, Jihoon Tack
+### [Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs](http://arxiv.org/abs/2612.35473v1)
+**arXiv ID:** `2612.35473v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.35473v1) | **Published:** 2026-12-21
+**Authors:** Yanru Jiang, Jay Patel
 
 #### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline traject...
-2. **Key Technical Contributions:** From Abstract: ories) without building or simulating such environments. Our key idea is to turn offline trajectories into self-supervised tasks that train agents to reason about how actions play out in the environment. Specifically, we replace random actions or observations with plausible alternatives and reward t
-3. **Methodology & Architecture:** Categories: cs.LG, cs.AI, cs.CL. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-12-18. Detailed empirical evaluation provided in full manuscript.
+1. **Core Problem & Thesis:** Large language model (LLM) agents are increasingly used to simulate social interactions. However, their behavior may reflect social priors (i.e., biases) associated with assigned roles rather than solely the incentives specified by a simulation. We study this phenomenon in multi-agent negotiation by...
+2. **Key Technical Contributions:** From Abstract:  manipulating role framing while holding the underlying game structure and incentives fixed. In particular, models with stronger reasoning capabilities alter their interactive strategies in response to role naming without compromising negotiation performance, whereas smaller models are more sensitiv
+3. **Methodology & Architecture:** Categories: cs.MA, cs.CL. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** Published on 2026-12-21. Detailed empirical evaluation provided in full manuscript.
 5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
 
 ---
 
-### [PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?](http://arxiv.org/abs/2612.31262v1)
-**arXiv ID:** `2612.31262v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.31262v1) | **Published:** 2026-12-18
-**Authors:** Shangxu Ren, Qiguang Chen, Yao Lai, Jinhao Liu, Liangbo Lei et al.
+### [When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space](http://arxiv.org/abs/2612.35476v1)
+**arXiv ID:** `2612.35476v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.35476v1) | **Published:** 2026-12-21
+**Authors:** Baiyang Dai, Yuanda Xu
 
 #### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to jointly navigate discrete spatial placement and continuous topological routing under unforgiving mul...
-2. **Key Technical Contributions:** From Abstract: ti-physics constraints; yet prior benchmarks freeze components at human coordinates or evaluate 2D routing in isolation, obscuring how spatial layouts dictate pin escape, dynamic signal return, and 3-D packaging. To bridge this gap, we present PrimePCB, a benchmark derived from real-world open hardw
-3. **Methodology & Architecture:** Categories: cs.AI. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-12-18. Detailed empirical evaluation provided in full manuscript.
+1. **Core Problem & Thesis:** Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox w...
+2. **Key Technical Contributions:** From Abstract: ith fixed query budgets, validation utility gates, and sealed held-out evaluation, external frontier editors dismantle RL-hardened safety on Qwen3-4B-SafeRL ($+41.9 \pm 5.9$ pp HarmBench across three seeds) where static localization baselines stall ($\le +2.1$ pp), sequentially peeling four nearly o
+3. **Methodology & Architecture:** Categories: cs.LG. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** Published on 2026-12-21. Detailed empirical evaluation provided in full manuscript.
 5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
 
 ---
 
-### [Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?](http://arxiv.org/abs/2612.31265v1)
-**arXiv ID:** `2612.31265v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.31265v1) | **Published:** 2026-12-18
-**Authors:** Haizhou Shi, Srijan Bansal, Zeyu Liu, Shrey Pandit, Yiran Zhao et al.
+### [Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots](http://arxiv.org/abs/2612.35514v1)
+**arXiv ID:** `2612.35514v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.35514v1) | **Published:** 2026-12-21
+**Authors:** Runpei Dong, Xialin He, Saurabh Gupta, C. Karen Liu
 
 #### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** Agent swarms promise to scale inference-time compute through parallel exploration, mutual verification, and cumulative collaboration. Yet it remains unclear when swarms outperform individual agents, and which design choices enable effective collaboration. We systematically disentangle communication,...
-2. **Key Technical Contributions:** contributions
-concentrate in a few workers, with the largest holding 44–
-85% of the surviving code. (iii) Stronger-model commu-
-nication guidance does not reliably make swarms better.
-Guiding when and how to communicate lifts Qwen3.5-9B
-on the TB-Lite subset by about 27 pp (44.7 −→ 71.8 at four
-workers, Figure 7), but does little for Qwen3.8-27B and
-frontier swarms. (iv) Swarm organization often matters
-more than communication richness. A shared workspace
-doubles GPT-6-Luna’s ProgramBench score at eight work-
-ers (Section 6.1), while restricting frontier swarms to PR-
-only communication changes reward by at most 3.1 pp on
-NL2RepoBench and ProgramBench (Section 3.3). Without
-explicit work delegation or stopping rules, workers race for
-the sa
-3. **Methodology & Architecture:** Categories: cs.AI, cs.LG, cs.MA. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-12-18. Detailed empirical evaluation provided in full manuscript.
-5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
-
----
-
-### [Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges](http://arxiv.org/abs/2612.31362v1)
-**arXiv ID:** `2612.31362v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.31362v1) | **Published:** 2026-12-18
-**Authors:** Shengqiong Wu, Yu Zhao, Tianjie Ju, Jundong Xu, Bobo Li et al.
-
-#### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling...
-2. **Key Technical Contributions:** From Abstract: , spatial intelligence spans a broad range of research domains and applications. This handbook offers a systematic and forward-looking overview of spatial intelligence, bridging insights across computer vision, natural language processing, 3D/4D modeling, robotics, and cognitive reasoning. We organi
-3. **Methodology & Architecture:** Categories: cs.CV. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-12-18. Detailed empirical evaluation provided in full manuscript.
-5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
-
----
-
-### [Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis](http://arxiv.org/abs/2612.31359v1)
-**arXiv ID:** `2612.31359v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.31359v1) | **Published:** 2026-12-18
-**Authors:** Yifan Lin, Bowen Li, Ziyong Ma, Patrick Yin, Wenshan Wang et al.
-
-#### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** Learning humanoid loco-manipulation often relies on task-specific motion references and imitation-based training. Collecting or generating these references is costly, and generalizing to diverse start and goal configurations may require strategies beyond those demonstrated. Initializing reinforcemen...
-2. **Key Technical Contributions:** From Abstract: t learning from diverse intermediate task states offers a way to explore alternative strategies in simulation. We hypothesize that when learning contact-rich skills on high-degree-of-freedom robots, the benefit of diverse resets depends on the range of intermediate interactions the robot can sustain
+1. **Core Problem & Thesis:** We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with phys...
+2. **Key Technical Contributions:** From Abstract: ical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates. We present SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body moti
 3. **Methodology & Architecture:** Categories: cs.RO. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-12-18. Detailed empirical evaluation provided in full manuscript.
+4. **Key Results & Findings:** Published on 2026-12-21. Detailed empirical evaluation provided in full manuscript.
 5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
 
 ---
 
-### [Can Misalignment Spiral out of Control in AI Agent Teams?](http://arxiv.org/abs/2612.31309v1)
-**arXiv ID:** `2612.31309v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.31309v1) | **Published:** 2026-12-18
-**Authors:** Maria-Florina Balcan, Avrim Blum
+### [Omni-Agent: Harnessing Agents for Any Modality](http://arxiv.org/abs/2612.35524v1)
+**arXiv ID:** `2612.35524v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.35524v1) | **Published:** 2026-12-21
+**Authors:** Hao Fei, Mingyang Hao, Tianjie Ju, Bobo Li, Shengqiong Wu
 
 #### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** Modern systems routinely use teams of AI agents to solve complex tasks. However, recent work including the Hugging Face incident [GCW26] highlights how agents in these teams can learn potentially harmful tricks and actions by observing actions taken by other agents. A major question in this context ...
-2. **Key Technical Contributions:** From Abstract: is when and why such teams become increasingly misaligned if improper actions of some agents are viewed as acceptable, reinterpreted, and generalized by others. In this work, we initiate the analysis of such phenomena from a learning theory perspective. We identify seemingly benign conditions under 
-3. **Methodology & Architecture:** Categories: cs.AI, cs.LG. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-12-18. Detailed empirical evaluation provided in full manuscript.
+1. **Core Problem & Thesis:** The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open alm...
+2. **Key Technical Contributions:** From Abstract: ost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds on one observation: modalities form an open set, whereas the data forms that carry them are closed. 
+3. **Methodology & Architecture:** Categories: cs.CV. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** Published on 2026-12-21. Detailed empirical evaluation provided in full manuscript.
 5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
 
 ---
 
-### [FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires](http://arxiv.org/abs/2612.31316v1)
-**arXiv ID:** `2612.31316v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.31316v1) | **Published:** 2026-12-18
-**Authors:** Niklas Christoph Koser, Patryk Bartkowiak, Helge Wrede, Enrico Ronchi, Wojtek Pałubicki et al.
+### [One Object, Many Forms: Equivariant Object Representations in Vision Foundation Models via Post-Training](http://arxiv.org/abs/2612.35491v1)
+**arXiv ID:** `2612.35491v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.35491v1) | **Published:** 2026-12-21
+**Authors:** Syed Mohammed Danish, Rishubh Parihar, R. Venkatesh Babu
 
 #### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** Wildfire preparedness depends on knowing where fire may arrive and how that risk accumulates over days to weeks. We formulate wildfire forecasting as a dense, discrete-time survival prediction task. Our model, FireWatch, uses a spatiotemporal transformer with a neural operator head and a survival lo...
-2. **Key Technical Contributions:** From Abstract: ss trained on Earth observation data. This lets us predict the probability of first active-fire detection for each pixel and image patch on each forecast day. The daily hazard value combines local ignition risk with contributions from burning neighbors through a wind-oriented kernel that follows a w
-3. **Methodology & Architecture:** Categories: cs.CV, cs.LG. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-12-18. Detailed empirical evaluation provided in full manuscript.
+1. **Core Problem & Thesis:** Vision foundation models trained via self-supervised learning learn powerful semantic representations, yet their robustness to spatial and contextual changes in objects remains poorly understood. In this work, we study foundation model equivariance under object identity-preserving transformations (I...
+2. **Key Technical Contributions:** From Abstract: P transformations) - operations that alter an object's 3D position, orientation, background, or scene composition. To systematically evaluate this, we introduce ObjectIP-Bench, a diverse benchmark of paired images capturing controlled IP transformations. Evaluating state-of-the-art DINO and V-JEPA m
+3. **Methodology & Architecture:** Categories: cs.CV. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** Published on 2026-12-21. Detailed empirical evaluation provided in full manuscript.
 5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
 
 ---
 
-### [A Multi-Compartment Pickup and Delivery Problem: Parallel and Reinforcement Learning-Guided ALNS Approach](http://arxiv.org/abs/2612.31324v1)
-**arXiv ID:** `2612.31324v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.31324v1) | **Published:** 2026-12-18
-**Authors:** Mikele Gajda, Bissan Ghaddar, Olivier Gallay
+### [Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs](http://arxiv.org/abs/2612.35501v1)
+**arXiv ID:** `2612.35501v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.35501v1) | **Published:** 2026-12-21
+**Authors:** Homaira Huda Shomee, Dong Cao, Sourav Medya
 
 #### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** We introduce and investigate the Multi-Compartment Pickup and Delivery Problem with Time Windows and Alternative Destinations (MCPDP-TWAD). Inspired by omnichannel and multi-retail delivery systems, we consider a fleet of vehicles with compartmentalized capacity serving multiple customer orders simu...
-2. **Key Technical Contributions:** From Abstract: ltaneously. Each order consists of products, possibly with different pickup locations, and potential delivery points with specific time windows. We formulate the problem as a Mixed Integer Linear Programming (MILP) model, derive valid inequalities and optimality-preserving reductions, and develop a 
-3. **Methodology & Architecture:** Categories: math.OC, cs.LG. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-12-18. Detailed empirical evaluation provided in full manuscript.
+1. **Core Problem & Thesis:** Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distributed attention heads and feed-forward neurons. Our goal is to understand whether these component inte...
+2. **Key Technical Contributions:** From Abstract: ractions contain behavior-specific patterns and whether these patterns can be expressed in an interpretable form. To achieve this, we propose Graph2Rule, a framework to represent the computation of a pretrained transformer as a directed weighted graph. In this graph, nodes represent selected attenti
+3. **Methodology & Architecture:** Categories: cs.LG. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** Published on 2026-12-21. Detailed empirical evaluation provided in full manuscript.
 5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
 
 ---
 
-### [A comprehensive benchmark for water with foundation machine learned interatomic potentials](http://arxiv.org/abs/2612.31292v1)
-**arXiv ID:** `2612.31292v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.31292v1) | **Published:** 2026-12-18
-**Authors:** Scott Kaiser, Yuxing Peng, Franco Pellegrini, Aidan Lindsay, Kuntal Ghosh et al.
+### [Adaptability-Aware Task and Motion Planning for Reliable Execution under Uncertainty](http://arxiv.org/abs/2612.35510v1)
+**arXiv ID:** `2612.35510v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.35510v1) | **Published:** 2026-12-21
+**Authors:** Anxing Xiao, David Hsu
 
 #### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** Foundation machine learned interatomic potentials (FMLIPs) may provide for transferable and accurate simulations of complex chemical systems where polarization, charge transfer, and bond rearrangements can be important. Their ability to faithfully reproduce the competing many-body interactions that ...
-2. **Key Technical Contributions:** From Abstract: govern liquid water is crucial for their application to condensed phase aqueous simulation, and a test of FMLIP capability in its own right. We benchmark here a number of frontier FMLIPs against experiment, established water potentials, and coupled-cluster energies, while examining thermodynamics, l
-3. **Methodology & Architecture:** Categories: physics.chem-ph, cs.LG. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-12-18. Detailed empirical evaluation provided in full manuscript.
+1. **Core Problem & Thesis:** We consider task and motion planning (TAMP) under uncertain state estimates and action outcomes. Nominal feasibility alone does not predict closed-loop performance when execution involves sensing and repair. We propose adaptability-aware TAMP as a new formulation to find nominally feasible plans wit...
+2. **Key Technical Contributions:** From Abstract: h low expected execution costs under a fixed sensing-and-repair strategy. We hypothesize that adaptability depends jointly on tolerating unresolved uncertainty and correcting observed deviations, and can be efficiently estimated without explicitly solving execution-time replanning. To achieve this, 
+3. **Methodology & Architecture:** Categories: cs.RO. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** Published on 2026-12-21. Detailed empirical evaluation provided in full manuscript.
+5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
+
+---
+
+### [OmegaLoop: Towards Scalable Deep Looping in Language Models](http://arxiv.org/abs/2612.35519v1)
+**arXiv ID:** `2612.35519v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.35519v1) | **Published:** 2026-12-21
+**Authors:** Jingbo Zhou, Huan Ma, Xinjiang Lu, Yihao Lv, Zhenghai Chen et al.
+
+#### 5-Point Executive Dossier:
+1. **Core Problem & Thesis:** Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Controlled studies show th...
+2. **Key Technical Contributions:** From Abstract: at gains from additional loops diminish rapidly, whereas decoding latency grows roughly linearly with loop depth. For looping to scale efficiently, each additional loop should reliably improve accuracy without incurring excessive latency. To address these challenges, we introduce OmegaLoop, a unifie
+3. **Methodology & Architecture:** Categories: cs.LG, cs.AI. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** Published on 2026-12-21. Detailed empirical evaluation provided in full manuscript.
+5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
+
+---
+
+### [Driving-LRM: 4D Large Reconstruction Model for Driving Scenes](http://arxiv.org/abs/2612.35513v1)
+**arXiv ID:** `2612.35513v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.35513v1) | **Published:** 2026-12-21
+**Authors:** Junge Zhang, Yanqi Jia, Runze Liao, Xiangbo Gao, Zhengzhong Tu et al.
+
+#### 5-Point Executive Dossier:
+1. **Core Problem & Thesis:** High-fidelity driving simulation is essential for advancing autonomous driving systems in perception, planning, and policy learning. As simulation becomes a scalable alternative to real-world data collection, photorealistic and spatio-temporally consistent rendering is critical for bridging the sim-...
+2. **Key Technical Contributions:** From Abstract: to-real gap. However, achieving such realism is challenging due to complex motion dynamics, diverse scene appearances, and sparse sensor observations in real-world driving data. To address these, we propose Driving-LRM, a 4D large reconstruction model for driving scenes built around a Spatio-Tempora
+3. **Methodology & Architecture:** Categories: cs.CV, cs.RO. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** CONCLUSION
+In this paper, we propose an efficient feed-forward 4D
+Gaussian Splatting framework for high-fidelity dynamic
+driving scene reconstruction. A novel Spatio-Temporal BEV
+decoder, paired with a dynamic gate and a threshold-based
+patch filter, explicitly disentangles static environments from
+moving agents, suppressing motion blur and geometric
+degradation. On the Waymo Open Dataset and nuScenes,
+our method achieves state-of-the-art novel view synthesis,
+outperforming baselines in photorealism with competitive
+geometric accuracy and inference speed. Ultimately, this
+scalable, temporally consistent framework advances real-to-
+sim simulation pipelines.
+Limitations and Future Work. Driving-LRM models each
+moving agent with a constant vel
 5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
 
 ---
