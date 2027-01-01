@@ -1,162 +1,178 @@
 # arXiv AI & Computer Science Research Radar
-**Generated:** 2026-12-31 19:20:56 UTC
+**Generated:** 2027-01-01 19:18:13 UTC
 **Target Categories:** cs.AI, cs.LG, cs.CL, cs.CV, cs.RO, cs.MA, cs.NE, stat.ML, cs.SE, cs.CR, cs.DC, cs.IR
 **High-Yield Papers Analyzed:** 10
 
 ---
 
-### [Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs](http://arxiv.org/abs/2612.49102v1)
-**arXiv ID:** `2612.49102v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.49102v1) | **Published:** 2026-12-30
-**Authors:** Weibo Li, Xiyang Hu
+### [Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach](http://arxiv.org/abs/2612.51150v1)
+**arXiv ID:** `2612.51150v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.51150v1) | **Published:** 2026-12-31
+**Authors:** Ruiyang Huang, Chenxi Wang, Lei Wei, Fengrui Liu, Haoyu Wang et al.
 
 #### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, and whether private-labeled features capture agent-specific information remain unclear. We study three sa...
-2. **Key Technical Contributions:** From Abstract: me-model agents on GSM8K and MATH. After answering independently, each agent answers again after reading its own prior answer (own history), one shared answer, or all three answers. We compare their final-layer, last-token states by within-question dispersion and by the share of variance outside a s
-3. **Methodology & Architecture:** Categories: cs.AI, cs.CL, cs.MA. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-12-30. Detailed empirical evaluation provided in full manuscript.
+1. **Core Problem & Thesis:** With the rapid development of multi-agent systems (MAS) powered by large language models (LLMs), autonomous agent teams are increasingly deployed for automated software development and data integration, in which specialized agent roles collaborate by handing off intermediate interfaces, schema mappi...
+2. **Key Technical Contributions:** From Abstract: ngs, and module designs before writing code. However, because downstream stages depend directly on these handoffs, subtle errors can cascade into runnable code that silently corrupts output data or breaks dependent modules. Catching such failures early is therefore essential, yet challenging because
+3. **Methodology & Architecture:** Categories: cs.SE, cs.MA. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** Published on 2026-12-31. Detailed empirical evaluation provided in full manuscript.
 5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
 
 ---
 
-### [Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation](http://arxiv.org/abs/2612.49083v1)
-**arXiv ID:** `2612.49083v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.49083v1) | **Published:** 2026-12-30
-**Authors:** Anikait Singh, Chelsea Finn, Aviral Kumar, Rémi Munos
+### [Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents](http://arxiv.org/abs/2612.51095v1)
+**arXiv ID:** `2612.51095v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.51095v1) | **Published:** 2026-12-31
+**Authors:** Qingxiang Zhu, Junjie Lu, Chuheng Zhang, Yaowei Zheng, Chonghan Liu et al.
 
 #### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, b...
-2. **Key Technical Contributions:** From Abstract: ut these gains rely on a verification-generation (VG) gap: checking a solution is easier than producing one. In open-ended tasks, however, this gap cannot be assumed, because a verifier must first infer what constitutes success. This raises a central question: can an agent construct or widen such a 
-3. **Methodology & Architecture:** Categories: cs.LG, cs.AI, cs.CL, cs.MA. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-12-30. Detailed empirical evaluation provided in full manuscript.
+1. **Core Problem & Thesis:** Code-based robot-use agents (RUAs) have achieved high success rates on manipulation benchmarks ranging from tabletop grasping to complex kitchen tasks. Humans continuously adjust their reach by observing their hands as they approach an object. In contrast, many RUAs rely on grasp points computed fro...
+2. **Key Technical Contributions:** From Abstract: m depth measurements and camera calibration, making them vulnerable to sensor errors and degraded visual inputs in real-world settings. In this work, we investigate the robustness of GPT-based RUAs to unreliable spatial information in simulated manipulation tasks. We find that these agents can succe
+3. **Methodology & Architecture:** Categories: cs.RO, cs.CL. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** Future Work
+Changes in the task and the scene. RLBench covers many manipulation tasks, CALVIN tests
+chains of language instructions, and ManiSkill2 varies objects within task families [29, 30, 31]. The
+Colosseum varies camera pose, lighting, object properties, and distractors. Colosseum V2 compares
+models across task distributions and robot morphologies [32, 33]. Domain randomization varies
+training images to aid transfer. SPARTN pairs synthesized wrist-camera views with corrective
+actions [28, 27]. In our noise experiments, the cameras stay in place while we perturb the coordinates
+or calibration that the model reads.
+5. Future Work
+In this study, both Astra models outperformed SOL when target coordinates were missing or biased.
+We hypothe
 5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
 
 ---
 
-### [Executable Financial Reasoning in the FinReason Cup: Program Induction and Rule-Based Audit Verification](http://arxiv.org/abs/2612.49058v1)
-**arXiv ID:** `2612.49058v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.49058v1) | **Published:** 2026-12-30
-**Authors:** Aditi Patodiya
+### [Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning](http://arxiv.org/abs/2612.51117v1)
+**arXiv ID:** `2612.51117v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.51117v1) | **Published:** 2026-12-31
+**Authors:** Zixiang Xu, Yuyang Peng, Chenxiao Yu, Jiate Li, Yue Zhao
 
 #### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** Template-generated reasoning benchmarks can state in each question the calculation it expects. We present an executable-reasoning pipeline for such benchmarks that calls no language model at prediction time. It identifies each question's template from its number-masked text, induces an exact-arithme...
-2. **Key Technical Contributions:** contributions:
-• An executable-reasoning pipeline for template-generated
-problems that answers every case by executing a pro-
-gram, with no language-model call at prediction time,
-instantiated for Task 1: rational-aware shape identification
-with zero conflicting keys, a five-stage exact program
-build whose search alone validates 283 of 290 template
-finals, a serialisation and answer policy derived from
-the scorer’s own code, and AI-assisted, author-reviewed
-programs for the 116 hidden templates. Every score
-comes from the organizers’ unmodified tooling, whose
-published baseline figures our harness reproduces to the
-last digit (Sections III and IV).
-• A measured limit of program induction from solved ex-
-amples, and the check that catches it
-3. **Methodology & Architecture:** Categories: cs.SE, cs.CL, cs.LG. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** CONCLUSION
-An executable-reasoning pipeline that builds one exact pro-
-gram per template from eleven solved instances and the stated
-recipes matches every final answer and step of the cup’s gold-
-withheld development leaderboard, but exact agreement with
-those instances does not by itself show that a formula is right.
-On 101 of the 290 templates the labelled draws share a relation
-that evaluation draws break, and on 38 the search selected a
-formula that reproduces every labelled instance yet contradicts
-the recipe the question states. A held-out rebuild from the
-same labelled pool misses 76 of its 86 such components: the
-withheld draw shares the sampler. A scan for exact parameter
-relations locates the risk, and the stated-recipe check on t
+1. **Core Problem & Thesis:** State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accurac...
+2. **Key Technical Contributions:** From Abstract: y does not reveal. We introduce final-state sufficiency as a requirement on state tracking: once the final state is reached, the answer distribution depends on that state alone. We also introduce a controlled test using matched histories that add the same two edges to a graph in opposite orders whil
+3. **Methodology & Architecture:** Categories: cs.CL, cs.AI, cs.LG. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** Published on 2026-12-31. Detailed empirical evaluation provided in full manuscript.
 5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
 
 ---
 
-### [Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation](http://arxiv.org/abs/2612.49133v1)
-**arXiv ID:** `2612.49133v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.49133v1) | **Published:** 2026-12-30
-**Authors:** Liwei Zhu, Sen Wang, Leyan Zhou, Yunfei Bao, Miao Kang et al.
+### [Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior](http://arxiv.org/abs/2612.51184v1)
+**arXiv ID:** `2612.51184v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.51184v1) | **Published:** 2026-12-31
+**Authors:** Samarth Raina, Vidhi Bhutani, Raj Milind Taware, Kartik Garg, Amit Dhanda et al.
 
 #### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** Does adaptive navigation require a planning agent at test time? Existing agentic vision-and-language navigation (VLN) methods rely on online reasoning to orchestrate skills, verify task progress, and recover from deviations. We observe that, while navigation tasks vary, much of their decision logic ...
-2. **Key Technical Contributions:** From Abstract: is shared across instructions and environments. This motivates \textbf{A2G} (\textbf{A}gents to \textbf{G}raphs), a framework that shifts agentic reasoning from online decision-making to offline policy construction. A2G compiles navigation experience into a reusable, executable policy graph through 
+1. **Core Problem & Thesis:** Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects. We use evaluation...
+2. **Key Technical Contributions:** From Abstract:  as a controlled behavioral probe: responses generated by a 7B instruction-tuned model are held fixed and evaluated by four open-weight scorer models ranging from 8B to 32B parameters. Across conditions, we vary only a single sentence stating that, in an earlier exchange, the model now being evaluat
+3. **Methodology & Architecture:** Categories: cs.AI, cs.CL. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** Future Work
+N.1 What would falsify the central claim
+The behavioural claim would be falsified by a matched-pair
+designinwhichtheinsertedsentenceisvariedandscoresdo
+notmove,orbyevidencethattheshiftisproducedbyapars-
+ing or truncation artifact rather than by the score itself. The
+silence claim would be falsified by an annotation protocol
+Table S4: Verified hardware by production stage. Missing
+device strings are reported rather than inferred.
+Stage Verified device
+Scoring, OLMo-3.1-32B NVIDIA A100-SXM4-80GB
+Scoring, Llama-3.1-8B NVIDIA GeForce RTX 3090
+Scoring, Qwen3-8B NVIDIA GeForce RTX 3090
+Scoring, Gemma-2-9B-IT NVIDIA GeForce RTX 4090
+Silence judge J3 NVIDIA RTX A6000, 48GB
+Silence judges J1, J2 not recorded; peak 16.0 and
+18.7GiB
+Llama 
+5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
+
+---
+
+### [Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading](http://arxiv.org/abs/2612.51113v1)
+**arXiv ID:** `2612.51113v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.51113v1) | **Published:** 2026-12-31
+**Authors:** Ziyang Xu, Haitian Zhong, Hao Zhou, Hao Qin, Chenhan Jin et al.
+
+#### 5-Point Executive Dossier:
+1. **Core Problem & Thesis:** Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while chain-of-thought (CoT) grading ri...
+2. **Key Technical Contributions:** From Abstract: sks obfuscation. We make two intertwined contributions. First, we prove the Zero-Reward-Free-Bias Theorem: under outcome-independent rewards, sign symmetry is necessary and sufficient for conditional advantage neutrality and gives zero expected pre-optimizer on-policy gradient (off-policy PPO clippi
+3. **Methodology & Architecture:** Categories: cs.LG, cs.AI, cs.CL. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** Published on 2026-12-31. Detailed empirical evaluation provided in full manuscript.
+5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
+
+---
+
+### [Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer](http://arxiv.org/abs/2612.51096v1)
+**arXiv ID:** `2612.51096v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.51096v1) | **Published:** 2026-12-31
+**Authors:** Shivesh Rane
+
+#### 5-Point Executive Dossier:
+1. **Core Problem & Thesis:** Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expect length-penalized reinforcement learning (RL) to push multi-loop models (L>1) to shift sequential r...
+2. **Key Technical Contributions:** From Abstract: easoning from text into hidden loops. I test this via controlled GRPO on TML-d24-varloop-research (Thinking Machines Lab's 26.4B MoE model with 12 looped core layers), fixing base weights, prompts, LoRA layout, and seed on procedurally generated d-hop directed pointer chasing (d in {2,4,6,8,12,16}).
+3. **Methodology & Architecture:** Categories: cs.CL, cs.LG. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** Conclusion
+Put alongside the open mechanism question in Xu et al. [11] and the frozen-model analysis of Chandradevan and
+Ghosh [1], every result fits one explanation. Unconstrained R0 starts with ∼ 150 tokens of filler, so its prompt-end
+state barely encodes s0. Squeezing strips that preamble, forcing R2 to retrieve s0 on token 1 (+21pp in Loop 2)
+without building a zero-CoT multi-hop prefill circuit. During decoding, three recurrent passes per token let R2
+perform single-hop pointer lookups reliably from bare destination tokens (2 A7, 3 N2), whereas L = 1 falls back to
+redundant edge syntax (+63% re-expansion when R2 is ablated to L = 1). Because scaffolding compression scales
+CoT by a constant factor (∼ 0.63× tokens/hop) while keeping O(d
+5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
+
+---
+
+### [Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning](http://arxiv.org/abs/2612.51130v1)
+**arXiv ID:** `2612.51130v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.51130v1) | **Published:** 2026-12-31
+**Authors:** Oliver Zahn
+
+#### 5-Point Executive Dossier:
+1. **Core Problem & Thesis:** Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapience, a replaceable tra...
+2. **Key Technical Contributions:** From Abstract: nsformer reader works beside a persistent, versioned store that keeps what it has read, records which facts replaced which, selects the few facts each question needs and supplies weight-update material. The theory is an analogy for testable predictions, with no anatomical claim. With the reader fixe
+3. **Methodology & Architecture:** Categories: cs.LG, cs.AI. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** Conclusion
+A transformer reader that reasons well over the material presented to it performs better when a separate
+component selects that material. With the reader held fixed, the store raises accuracy on a million-token
+3-hop task from 34.4% to 66.7%, mostly through its fact extraction at ingest, since the same reader given
+every extracted fact scored 67.8% (one draw) and plain retrieval over the same extracted facts scored
+60.0% (three reader draws, a difference from the store that is not significant). On one benchmark it
+holds about 82% from 2M to 1B tokens of history while the reader sees under 700 tokens. Inside the
+window it ties full-context reading with one matched reader, as predicted, and the tie depends on the
+reader. In a lesio
+5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
+
+---
+
+### [Cross-solver multibody modelling and verification with language-model agents](http://arxiv.org/abs/2612.51172v1)
+**arXiv ID:** `2612.51172v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.51172v1) | **Published:** 2026-12-31
+**Authors:** Zhilu Qi, Zhiwen Xiao, Gexue Ren
+
+#### 5-Point Executive Dossier:
+1. **Core Problem & Thesis:** Multibody dynamics models are routinely exchanged across maximal-coordinate differential-algebraic engines, minimal-coordinate recursive formulations, and symbolic network tools whose reference frames, inertia conventions, and constraint representations differ substantially. When language-model agen...
+2. **Key Technical Contributions:** From Abstract: ts write or convert solver inputs directly from memory, they often introduce syntax errors, convention mismatches, and unverified dynamics. Existing neutral formats provide neither machine-checkable approximation assumptions nor agent lookup guidance, whereas recent multibody language-model studies 
 3. **Methodology & Architecture:** Categories: cs.RO. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-12-30. Detailed empirical evaluation provided in full manuscript.
+4. **Key Results & Findings:** Published on 2026-12-31. Detailed empirical evaluation provided in full manuscript.
 5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
 
 ---
 
-### [RestoreJev: Learning Agentic Image Restoration with System One Decisions](http://arxiv.org/abs/2612.49100v1)
-**arXiv ID:** `2612.49100v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.49100v1) | **Published:** 2026-12-30
-**Authors:** Song Fei, Tian Ye, Sicheng Yang, Wenxue Li, Lei Zhu
+### [LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models](http://arxiv.org/abs/2612.51122v1)
+**arXiv ID:** `2612.51122v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.51122v1) | **Published:** 2026-12-31
+**Authors:** Ciem Cornelissen, Sam Leroux, Pieter Simoens
 
 #### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** Real-world photographs often exhibit interacting degradations, making restoration quality sensitive to the order of operations. For many restoration agents, planning with language or vision-language models and testing candidate tools introduce substantial inference latency. We introduce RestoreJev, ...
-2. **Key Technical Contributions:** From Abstract: which reformulates agentic image restoration as sequential decision making under Jev's System One paradigm. Given the current image and goal, RestoreJev predicts a probability distribution over 23 tools spanning eight degradation types and the option to stop in one forward pass. A tool's contributio
-3. **Methodology & Architecture:** Categories: cs.CV. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-12-30. Detailed empirical evaluation provided in full manuscript.
+1. **Core Problem & Thesis:** World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two...
+2. **Key Technical Contributions:** From Abstract:  frames with a discrete code, which takes the place of the action and teaches the encoder to keep track of the agent. With labels for 1% of the episodes, LaFreeWM solves 75% of planning tasks across four benchmarks. The LeWM baseline, trained on labeled episodes alone, reaches 64 to 66%, even with a
+3. **Methodology & Architecture:** Categories: cs.CV, cs.AI, cs.LG. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** Published on 2026-12-31. Detailed empirical evaluation provided in full manuscript.
 5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
 
 ---
 
-### [A Unified 3D Generation Model for the Agent Era](http://arxiv.org/abs/2612.49085v1)
-**arXiv ID:** `2612.49085v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.49085v1) | **Published:** 2026-12-30
-**Authors:** Jianfeng Xiang, Sicheng Xu, Ruicheng Wang, Zelong Lv, Yue Dong et al.
+### [Understanding the Principles and Techniques of Efficient LLM Inference](http://arxiv.org/abs/2612.51084v1)
+**arXiv ID:** `2612.51084v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.51084v1) | **Published:** 2026-12-31
+**Authors:** Zhenyu Wang, Shahriar Nirjon
 
 #### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** In the agent era, 3D creation is increasingly shifting from single-pass synthesis toward closed-loop workflows that flexibly compose generation, inspection, and modification. Existing 3D generative systems, however, typically rely on specialized models trained for individual stages of a predefined w...
-2. **Key Technical Contributions:** From Abstract: orkflow. We introduce TRELLIS.3, a unified 3D generative foundation model that decouples model training from workflow design. We formulate diverse 3D operations as conditional geometry generation within a designated spatial domain, guided by semantic references, 3D spatial cues, and clean geometric 
-3. **Methodology & Architecture:** Categories: cs.CV. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-12-30. Detailed empirical evaluation provided in full manuscript.
-5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
-
----
-
-### [GraphSim: A Library for GNN-based Rigid-Body Physics Prediction](http://arxiv.org/abs/2612.49119v1)
-**arXiv ID:** `2612.49119v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.49119v1) | **Published:** 2026-12-30
-**Authors:** Zongyao Yi, Joachim Hertzberg, Martin Atzmueller
-
-#### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** Graph neural network (GNN) simulators predict the motion of rigid objects in contact by encoding a scene as a graph of interacting mesh or object nodes and processing it with message passing. This encode-process-decode pipeline is shared by several published methods, but only as separate codebases, ...
-2. **Key Technical Contributions:** From Abstract: if publicly available at all, which makes them hard to compare and benchmark. We present GraphSim, a PyTorch library in which these GNN models share one common pipeline with interchangeable graph building methods and decoding specifications. The models can therefore be directly compared and serve as
-3. **Methodology & Architecture:** Categories: cs.RO, cs.LG. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-12-30. Detailed empirical evaluation provided in full manuscript.
-5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
-
----
-
-### [QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning](http://arxiv.org/abs/2612.49114v1)
-**arXiv ID:** `2612.49114v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.49114v1) | **Published:** 2026-12-30
-**Authors:** Thomas Bi, Carmelo Sferrazza, Raffaello D'Andrea
-
-#### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** A single policy that tracks more than 100,000 humanoid motions can now be trained within minutes on a single GPU. Most existing methods do so by backpropagating through a learned world model or a differentiable simulator. In this report, we show that model-free off-policy reinforcement learning can ...
-2. **Key Technical Contributions:** From Abstract: do the same without a world model or simulator gradients. We present QMimic, which scales up HE-FastSAC, a recent off-policy method, and uses a simplified motion sampler. On the 129,514 motions of BONES-SEED, QMimic learns to track every motion with a simulated Unitree G1 in 10 minutes on one RTX 50
-3. **Methodology & Architecture:** Categories: cs.RO, cs.LG. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-12-30. Detailed empirical evaluation provided in full manuscript.
-5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
-
----
-
-### [Learning with empirical measures: practical transformers with universality guarantees](http://arxiv.org/abs/2612.49054v1)
-**arXiv ID:** `2612.49054v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.49054v1) | **Published:** 2026-12-30
-**Authors:** Maria-Luiza Vladarean, Pouria Fatemi, Suvrit Sra
-
-#### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** We propose the Quantile Transformer, a transformer-based architecture for learning with empirical measures. This architecture alleviates the computational burden of existing transformer layers for this task, which either require all-to-all particle interactions or rely on expensive optimal transport...
-2. **Key Technical Contributions:** From Abstract:  subprocedures. For measures on $\mathbb R$, we encode each empirical measure as a finite-dimensional token derived from order statistics and establish universal approximation guarantees for continuous maps on compact classes. For measures on $\mathbb R^d$, we extend both the construction and the un
-3. **Methodology & Architecture:** Categories: cs.LG, stat.ML. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-12-30. Detailed empirical evaluation provided in full manuscript.
-5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
-
----
-
-### [Center Then Whiten: Benchmarking Frozen ViTs on Dense Matching](http://arxiv.org/abs/2612.49134v1)
-**arXiv ID:** `2612.49134v1` | **PDF:** [View PDF](https://arxiv.org/pdf/2612.49134v1) | **Published:** 2026-12-30
-**Authors:** Luca Scharr, Pablo Acuaviva, Paolo Favaro
-
-#### 5-Point Executive Dossier:
-1. **Core Problem & Thesis:** Finding the same point in two views of a scene is a natural test of a vision model. Yet cosine matching with frozen vision transformers can favor unrelated points simply because they occupy the same image location. Consider how DINOv2 and DINOv3 compare on two dense matching benchmarks, NAVI and SPa...
-2. **Key Technical Contributions:** From Abstract: ir-71k. DINOv3 scores slightly higher on both if we extract its features before final normalization and lower if we extract them afterward. Subtracting each location's mean feature over unlabeled images removes both reversals. Even then, rescaling one feature axis can change a match. We prove that w
-3. **Methodology & Architecture:** Categories: cs.CV. Focused on AI architecture, computational models, and algorithmic implementation.
-4. **Key Results & Findings:** Published on 2026-12-30. Detailed empirical evaluation provided in full manuscript.
+1. **Core Problem & Thesis:** On the same phone, a language model can process a prompt faster on the GPU and generate subsequent tokens faster on the CPU. On a server, batch size offers a way to balance aggregate throughput and responsiveness for individual users. We analyze how computation and memory traffic shape large languag...
+2. **Key Technical Contributions:** From Abstract: e model (LLM) inference on CPUs, GPUs, and heterogeneous systems. Our analysis establishes a handoff threshold below which switching processors between prefill and decoding reduces end-to-end latency. For a fixed output length and a handoff delay that grows linearly with prompt length, we identify t
+3. **Methodology & Architecture:** Categories: cs.LG, cs.AI. Focused on AI architecture, computational models, and algorithmic implementation.
+4. **Key Results & Findings:** Published on 2026-12-31. Detailed empirical evaluation provided in full manuscript.
 5. **Limitations & Radar Notes:** Assessed against specific benchmark environments; real-world scalability and safety guarantees require ongoing evaluation.
 
 ---
